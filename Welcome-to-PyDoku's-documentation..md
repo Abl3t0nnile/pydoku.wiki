@@ -1,1 +1,0 @@
-PyDoku is a private software project. Its goal is to implement a deductive sudoku solving algorithm for standard 9 x 9 grids using Python. This means, that the solving script, contained in this module, will use logical deduction techniques, known from human solving paths, to find the solution of any given puzzle, rather than using a brute force approach.
